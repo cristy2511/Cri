@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Manda una foto</title>
+  <style>
+    body { font-family: system-ui, Arial; display:flex;align-items:center;justify-content:center;
+           height:100vh;margin:0;background:#f7f7f8; }
+    .card { text-align:center;padding:28px;border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,0.08);
+           background:white;max-width:420px;}
+    h1{ font-size:20px;margin:0 0 12px;}
+    p{ margin:0 0 18px;color:#444;}
+    a.button{ display:inline-block;padding:10px 18px;border-radius:10px;text-decoration:none;
+             border:1px solid #222;font-weight:600;}
+    small { display:block;margin-top:12px;color:#777;}
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Manda una foto insieme a una persona che ti rende felice</h1>
+    <p>Clicca qui sotto per aprire il mio profilo Instagram e mandarmi la foto 😊</p>
+    <a class="button" href="https://instagram.com/cristiannecl" target="_blank" rel="noopener">
+      Apri Instagram
+    </a>
+    <small>Non condividere foto di altre persone senza il loro consenso.</small>
+  </div>
+</body>
+</html>
